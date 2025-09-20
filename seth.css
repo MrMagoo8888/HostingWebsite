@@ -1,0 +1,47 @@
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a  {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: gray; /* Set background to white */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); /* Add light shadow */
+}
+
+.sidebar ul li a:hover {
+    background-color: #e6e6e6;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+}
+
+.CenteredH1 {
+
+    text-align: center;
+    font-size: 50;
+    font-family: sans-serif;
+    
+
+
+}
+
+.spaceing {
+
+    margin-bottom: 30px;
+
+}
+
+.endspace {
+
+margin-top: 30px;
+
+}
